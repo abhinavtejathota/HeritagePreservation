@@ -7,6 +7,7 @@ require("dotenv").config({ path: path.join(__dirname, ".env") });
 const db = require("./db");
 const { registerAiRoutes } = require("./ai_routes");
 const { registerResearchRoutes } = require("./research_routes");
+const { registerContributeRoutes } = require("./contribute_routes");
 
 const app = express();
 app.use(cors());
@@ -37,6 +38,7 @@ if (fs.existsSync(WEBGL_ROOT)) {
 
 registerResearchRoutes(app, db);
 registerAiRoutes(app, db);
+registerContributeRoutes(app, db);
 
 app.get("/api/health", (req, res) => {
   res.json({

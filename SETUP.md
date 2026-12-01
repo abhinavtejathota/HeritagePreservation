@@ -217,3 +217,21 @@ Committed / generated pickles under `Clustering/Pickles/` may already exist loca
 **Chat framing:** Agent Hybrid RAG (extractive + your hybrid index) is primary; Local GGUF is fallback — not “we fine-tuned a local chat LLM.” Cloud keys in Agent-Based are optional polish only. Use `--with-api-fallback` for the separate Api-Based cloud service if needed.
 
 See also: root `README.md`, `TODO.md` (measured metrics), `docs/PHASE2_HANDOFF.md`.
+
+---
+
+## 7. Contribute (no login)
+
+Public **Contribute** nav to submit. **Contributions** nav is the public gallery. Accept never writes `heritage_sites`.
+
+| Path | What |
+|------|------|
+| `/contribute` | Hub + Git PR instructions |
+| `/contribute/propose` | New site form (photo, coords, source, license, captcha) |
+| `/contribute/improve` | One-field correction (becomes a community note if accepted) |
+| `/contribute/queue` | Public pending / needs-sources / accepted / rejected |
+| `/contribute/review` | Local agent reports; Accept → Contributions gallery |
+| `/contributions` | Accepted community sites (not the n=49 corpus) |
+| `/contributions/:id` | Community site page |
+
+App creates `site_submissions` on startup (or run `scripts/schema_site_submissions.sql`). Optional `CONTRIBUTE_SECRET` in `Application/backend/server/.env`. Re-run agents: `python scripts/verify_submissions.py`. The Git PR path (`candidates.csv`) is the only way to grow the *research* CSV.

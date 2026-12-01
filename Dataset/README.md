@@ -19,7 +19,7 @@ Name, Country, Continent, Era / year midpoint, Civilization, Religion, Architect
 ## Sources & growth policy
 
 - Rows are **curated project metadata** for verified heritage landmarks (public encyclopedic / UNESCO-style descriptions), not scraped social media.
-- **Do not invent sites.** New sites go through `candidates/` + `scripts/validate_site_growth.py` (image + metadata + optional coords).
+- **Do not invent sites.** Public form proposals land in `site_submissions` and, if accepted, in the **Contributions** gallery only — never auto-merged into n=49. Git path for *research* corpus growth: `candidates/` + `scripts/validate_site_growth.py`.
 - API transparency: `GET /api/dataset/stats` returns n, continent/country counts, and feature distributions for the paper / demo.
 
 ## Paper figures

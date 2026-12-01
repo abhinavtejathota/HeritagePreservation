@@ -9,6 +9,8 @@ Adding sites to the live corpus requires **all** of:
 5. Then merge into `Dataset/heritage_sites_v2.csv` + `scripts/sync_sites_to_db.py`
 6. Re-run Clustering train/benchmark/rag_index scripts
 
+The in-app Contribute flow (`/contribute`) writes the same queue (`site_submissions`). Agents triage; **Accept** on `/contribute/review` performs steps 2–5. Clustering/RAG still need step 6 when you want models to include the new row.
+
 Until then, **n stays 49**. Scale experiments that expand feature matrices synthetically are labeled as such in metrics JSON — not real sites.
 
 ## candidates.csv columns

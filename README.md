@@ -118,7 +118,7 @@ Local LLM impact: strengthens **offline demos**, not the core novelty. Report re
 ## Module map
 
 ```
-Application/          # Express + React (unified :8175)
+Application/          # Express + React (unified :8175; Contribute at /contribute)
 Chatbot/Agent-Based/  # Primary chat (TS) — RAG + bundled heritage-lm MiniGPT (:8180)
 Chatbot/Local-RAG/    # GGUF offline fallback only (:8176) — not the UI entrypoint
 Clustering/           # ML API, train_*, benchmark, rag_index
@@ -153,16 +153,20 @@ requirements.txt      # Root Python deps (create your own venv)
 **Express `:8175`**
 - `GET /api/health`, `/api/sites`, `/api/sites/:name/similar`, spatial polygons proxy  
 - Serves `frontend/build` SPA  
+- Contribute: `POST /api/contribute/sites`, `/improvements`, `GET /api/contribute/queue`, curator `/api/contribute/review/*`  
 - Exclusive research routes (not linked in UI): see **Exclusive research endpoints** above  
 
 ---
 
 ## Database
 
-- `heritage_sites` — attributes, coords, ranks  
+- `heritage_sites` — attributes, coords, ranks (live research corpus)  
 - `site_similarity` — logged recommendation JSON  
+- `site_submissions` — anonymous Contribute queue; **accepted** rows are the Contributions gallery (not `heritage_sites`)
 
 Sync: `python scripts/sync_sites_to_db.py` (never invent sites).
+
+**Contribute (no login):** UI `/contribute` to propose. **Contributions** `/contributions` is the public gallery of accepted community sites. Agents triage. Optional `CONTRIBUTE_SECRET` for review off-localhost. Research n=49 is untouched.
 
 ---
 

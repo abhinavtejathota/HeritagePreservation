@@ -378,8 +378,56 @@ export default function Dashboard() {
           </button>
         </div>
         {/* SITE GUESS - full puzzle lives on /Play */}
-        <div className="mt-28 mb-24 flex flex-col items-center px-2">
+        <div className="mt-28 mb-10 flex flex-col items-center px-2">
           <SiteGuesserTeaser />
+        </div>
+        <div className="mb-10 flex flex-col items-center px-2">
+          <button
+            type="button"
+            onClick={() => navigate("/contribute")}
+            className="group relative w-full max-w-[1250px] mx-auto overflow-hidden rounded-3xl shadow-lg ring-1 ring-stone-200"
+          >
+            <div className="absolute inset-0 bg-gradient-to-br from-amber-900 via-stone-800 to-stone-900" />
+            <div className="relative px-8 py-16 md:py-20 text-left text-white">
+              <p className="text-sm uppercase tracking-[0.2em] text-amber-200/90 mb-3">
+                Contribute
+              </p>
+              <h2 className="text-4xl md:text-5xl font-semibold mb-4 group-hover:translate-x-1 transition-transform">
+                Propose a site, openly
+              </h2>
+              <p className="text-lg text-stone-200 max-w-2xl">
+                No login. Agents on this machine triage every upload. Accepted
+                sites go to Contributions — the research corpus stays n=49.
+              </p>
+              <span className="inline-block mt-8 px-5 py-2.5 rounded-full bg-white text-stone-900 text-sm font-medium group-hover:bg-amber-100 transition">
+                Open contribute →
+              </span>
+            </div>
+          </button>
+        </div>
+        <div className="mb-24 flex flex-col items-center px-2">
+          <button
+            type="button"
+            onClick={() => navigate("/contributions")}
+            className="group relative w-full max-w-[1250px] mx-auto overflow-hidden rounded-3xl shadow-lg ring-1 ring-stone-200"
+          >
+            <div className="absolute inset-0 bg-gradient-to-br from-stone-800 via-amber-900 to-amber-800" />
+            <div className="relative px-8 py-16 md:py-20 text-left text-white">
+              <p className="text-sm uppercase tracking-[0.2em] text-amber-200/90 mb-3">
+                Contributions
+              </p>
+              <h2 className="text-4xl md:text-5xl font-semibold mb-4 group-hover:translate-x-1 transition-transform">
+                Community sites
+              </h2>
+              <p className="text-lg text-stone-200 max-w-2xl">
+                Open-source additions live here only. They are not mixed into
+                Explore, similarity, or chat.
+              </p>
+              <span className="inline-block mt-8 px-5 py-2.5 rounded-full bg-white text-stone-900 text-sm font-medium group-hover:bg-amber-100 transition">
+                Open contributions →
+              </span>
+            </div>
+          </button>
         </div>
       </main>
     </div>

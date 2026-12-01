@@ -6,4 +6,6 @@ export const NAV_LINKS = [
   { name: "Favourites", to: "/Favourites" },
   { name: "Play", to: "/Play" },
   { name: "Trail", to: "/Trail" },
+  { name: "Contributions", to: "/contributions" },
+  { name: "Contribute", to: "/contribute" },
 ];
